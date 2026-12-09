@@ -4,12 +4,6 @@
 
 یک ماژول کوچک برای KernelSU / Magisk که اشباع رنگ (Saturation) نمایشگر را در هر بار بوت، با استفاده از SurfaceFlinger روی **۱.۱** تنظیم می‌کند.
 
-![Version](https://img.shields.io/badge/version-1.1-blue)
-![Root](https://img.shields.io/badge/KernelSU%20%7C%20Magisk-supported-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
-
-[English README](README.md)
-
 ## ویژگی‌ها
 
 - اعمال خودکار سچوریشن `1.1` بعد از هر بار بوت
@@ -85,9 +79,3 @@ saturation_boost/
 ## سلب مسئولیت
 
 استفاده از این ماژول بر عهده خود شماست. سازنده مسئولیتی در قبال آسیب احتمالی به دستگاه ندارد.
-
-## لایسنس
-
-MIT
-
-</div>
